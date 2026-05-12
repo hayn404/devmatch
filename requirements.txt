@@ -1,0 +1,20 @@
+# ─── Core Big Data ───────────────────────────────────────────────────────────
+pyspark==3.5.0
+
+# ─── Kafka ────────────────────────────────────────────────────────────────────
+confluent-kafka==2.3.0
+
+# ─── Data processing ──────────────────────────────────────────────────────────
+pandas==2.1.4
+numpy==1.26.3
+pyarrow==14.0.2        # efficient Pandas ↔ Spark data transfer
+
+# ─── Dashboard ────────────────────────────────────────────────────────────────
+streamlit==1.31.0
+plotly==5.18.0
+watchdog==4.0.0        # Streamlit file-watcher
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv==1.0.0   # environment variable management
+tqdm==4.66.1           # progress bars in data generator
+requests==2.31.0       # HTTP calls (GH Archive download fallback)
